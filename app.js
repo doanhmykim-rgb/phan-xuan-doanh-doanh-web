@@ -804,11 +804,13 @@ document.addEventListener('DOMContentLoaded', () => {
               `<li><strong>Vai trò:</strong> Đại diện Kinh doanh Xuất sắc Chubb Life Việt Nam (Khu vực Miền Nam 02) · Thành viên Champion Club x Elite Club · Hơn 21 năm Tư vấn Tài chính Toàn tâm.</li>` +
               `<li><strong>Hotline / Zalo 24/7:</strong> <strong>0909 022 280</strong></li>` +
               `<li><strong>Khu vực:</strong> TP. Hồ Chí Minh &amp; Tư vấn trực tuyến 1-1 toàn quốc.</li>` +
-              `<li><strong>Facebook:</strong> @doanhdoanhbaohiem</li></ul>`,
+              `<li><strong>Facebook:</strong> @doanhdoanhbaohiem</li>` +
+              `<li><strong>YouTube:</strong> @VươnTầmDN2025</li></ul>`,
         actions: [
           { label: '📞 Gọi 0909 022 280', href: 'tel:0909022280', variant: 'emerald' },
           { label: '💬 Mở Zalo', href: 'https://zalo.me/0909022280', external: true, variant: 'pink' },
-          { label: '📘 Facebook', href: 'https://www.facebook.com/doanhdoanhbaohiem/', external: true }
+          { label: '📘 Facebook', href: 'https://www.facebook.com/doanhdoanhbaohiem/', external: true },
+          { label: '▶️ YouTube', href: 'https://www.youtube.com/@V%C6%B0%C6%A1nT%E1%BA%A7mDN2025', external: true }
         ]
       };
     }
